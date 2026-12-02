@@ -1,0 +1,5 @@
+{
+  "schema": "sci-archive/0.1",
+  "bundle_url": "https://raw.githubusercontent.com/rykaufman/sci-publications/main/sci/bundles/{id}.zip",
+  "list_url": "https://raw.githubusercontent.com/rykaufman/sci-publications/main/sci/publications.txt"
+}

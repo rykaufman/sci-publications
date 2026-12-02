@@ -1,0 +1,1 @@
+{"schema":"sci-key-claim/0.1","public_key":{"kty":"OKP","crv":"Ed25519","x":"tM2pvk0cneaSPgzR4gzBQGo2x_5WQqJrQMxXrzBqNp8"},"account":{"type":"github","id":"rykaufman"},"expires":"2027-03-02T00:28:36Z","name":"rykaufman"}
